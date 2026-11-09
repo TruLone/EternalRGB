@@ -12,7 +12,7 @@ The absolute best malware i've ever made, and my final contribution to the GDI c
 * Features a custom MBR that cycles through 6 different effects.
 
 # Showcase video by me
-You can find it on my YouTube: https://youtu.be/sSo0Z-bxSoM
+You can find it on my YouTube: https://youtu.be/sSo0Z-bxSoM (Outdated, this does not have the custom BSoD)
 
 # Screenshots
 <img width="1024" height="764" alt="image" src="https://github.com/user-attachments/assets/ef9bbfc8-6ef4-4a12-b937-5e9e7b836623" />
